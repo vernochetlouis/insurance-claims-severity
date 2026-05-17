@@ -1,0 +1,32 @@
+{
+  "champion": "catboost",
+  "summary_plot": "reports/figures/shap_summary.png",
+  "importance_plot": "reports/figures/shap_feature_importance.png",
+  "waterfalls": {
+    "small_claim": "reports/figures/shap_waterfall_small_claim.png",
+    "medium_claim": "reports/figures/shap_waterfall_medium_claim.png",
+    "large_claim": "reports/figures/shap_waterfall_large_claim.png"
+  },
+  "top_features": [
+    "cont1",
+    "cont2",
+    "cat1_freq",
+    "cat1_ord",
+    "cont3",
+    "cat2_freq",
+    "cat2_ord",
+    "cont4",
+    "cont5",
+    "fe_prod_cont4_cont11",
+    "fe_prod_cont4_cont14",
+    "fe_prod_cont4_cont10",
+    "cont13",
+    "cont6",
+    "fe_prod_cont10_cont8",
+    "fe_prod_cont8_cont14",
+    "fe_prod_cont11_cont14",
+    "fe_prod_cont10_cont7",
+    "fe_cont_max",
+    "cont9"
+  ]
+}
